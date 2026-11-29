@@ -77,8 +77,10 @@ Relying solely on historical sales data—without analyzing the relationship bet
 |Estimated time saving \. | To be measured – AI can reduce manual data comparison and report preparation time|<br/>
 |Human judgment needed  \. | Intermediate-level Sales Analysts are required to verify assumptions and assess risks before forwarding the results to P03.
 |Estimated time saving\.| Unknown – AI can reduce the time it takes to compile, compare, and evaluate data; needs testing to measure reality. <br/>
-**Human-in-the-loop role:** The Sales Analyst reviews the insights and inventory risks identified by AI, ensuring that the recommendations are appropriate before transferring the data to P03 for stock allocation planning.|<br/>
-**Scaling note:** P02 can be reused across various product groups and sales campaigns, helping to standardize the analysis process, reduce manual tasks, and assist P03 in creating more consistent inventory plans.|<br/>
+
+**Human-in-the-loop role:** The Sales Analyst reviews the insights and inventory risks identified by AI, ensuring that the recommendations are appropriate before transferring the data to P03 for stock allocation planning. <br/>
+
+**Scaling note:** P02 can be reused across various product groups and sales campaigns, helping to standardize the analysis process, reduce manual tasks, and assist P03 in creating more consistent inventory plans. <br/>
 # ⚠️ Risks and Limitations
 |Risk|	Level| Mitigation \|<br/>
 | :--- |:---:|:--- |
@@ -90,20 +92,23 @@ Over-reliance on AI recommendations: Employees might depend entirely on AI-gener
 **Overall Risk Rating: MEDIUM** – AI can improve analytical efficiency, but historical data is insufficient to determine Black Friday demand accurately. Therefore, verify the data and maintain human oversight before planning inventory. <br/>
 # 🔄 Version History
 **Prompt Development & Iteration – P01**<br/>
-*v2.1 — Initial Draft*
+**v2.1** — Initial Draft*
 **Output:** Generated a table summarising sales performance, stock availability, campaign priorities, and brief recommendations for all three products. <br/>
 **Observed effect:** Clearly presented product comparisons and identified Bluetooth Speaker as having the lowest stock coverage (43%). However, the analysis mainly summarised existing P01 data without explaining inventory risks in depth.  <br/>
 **Lesson learned:** The prompt needed more specific requirements to analyse historical demand, assess potential stockout risks and provide actionable inventory recommendations.<br/>
-*v2.2 – Improved Prompt
+**v2.2** – Improved Prompt
 **Output:** Provided deeper analysis of historical sales patterns, stock coverage, potential inventory risks, and recommended inventory actions for each product. It identified Bluetooth Speaker as the highest stockout risk, followed by Wireless Headphones. <br/>
 **Observed effect:** The output moved beyond basic summaries by explaining how sales patterns and current stock could affect Black Friday planning. Recommendations also became more specific, such as prioritising online and Store A allocation and monitoring stock levels. <br/>
 **Lesson learned:** Adding structured analysis requirements and numerical evidence improved the depth and usefulness of the output. Explicitly distinguishing historical sales from future demand also helped prevent unsupported Black Friday forecasts.<br/>
 # 📊 A/B Test Results<br/>
-|Criteria|	V2.1| V2.2| <br/>
-| :--- |:---|:--- |
-| Sales analysis\. |:3/5	\.|:4/5\.|
-| Inventory Assessment\. |:3/5	\.|:5/5\.|
-| Risk identification\. |:3/5	\.|:4.6/5\.|
-| Actionable recommendations\. |:3/5	\.|:4.8/5\.|
+|Criteria\.|V2.1\.|V2.2\.| <br/>
+|:---| |:---| |:---| <br/>
+| Sales analysis. |:3/5\.|:4/5\.|
+| Inventory Assessment. |:3/5\.|:5/5\.|
+| Risk identification\. |:3/5\.|:4.6/5\.|
+| Actionable recommendations\. |:3/5\.|:4.8/5\.|
 | Forecast reliability\. |:3/5	\.|:4.7/5\.|
-| Overall\. |:3/5	\.|:4.62/5\.|<br/>
+| Overall\. |:3/5\.|:4.62/5\.|<br/>
+# Related Prompts
+Previous in chain: [P01](https://github.com/nhatnam550102-code/01---Product-Inventory-Planning.git)<br/>
+Next in chain: 
