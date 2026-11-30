@@ -111,4 +111,4 @@ Over-reliance on AI recommendations: Employees might depend entirely on AI-gener
 | Overall\. |:3/5\.|:4.62/5\.|<br/>
 # Related Prompts
 Previous in chain: [P01](https://github.com/nhatnam550102-code/01---Product-Inventory-Planning.git)<br/>
-Next in chain: 
+Next in chain: [P03](https://github.com/nhatnam550102-code/P03-Inventory-Stock-Allocation.git)
